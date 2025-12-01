@@ -1,0 +1,32 @@
+{
+  "nav": {
+    "home": "Domů",
+    "fleet": "Vozový park",
+    "about": "O nás",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "SYSTÉM SPRÁVY PŮJČOVNY AUTOMOBILŮ",
+    "search": "Hledat",
+    "pickupLocation": "Místo vyzvednutí",
+    "pickupDate": "Datum vyzvednutí",
+    "pickupTime": "Čas vyzvednutí",
+    "returnDate": "Datum vrácení",
+    "returnTime": "Čas vrácení"
+  },
+  "features": {
+    "fleet": {
+      "title": "Správa vozového parku",
+      "description": "Komplexní správa vozového parku s sledováním dostupnosti v reálném čase a vizuálním zobrazením všech vozidel s vysoce kvalitními fotografiemi a specifikacemi."
+    },
+    "automation": {
+      "title": "Automatizovaná rezervace",
+      "description": "Chytrý rezervační systém s logikou dostupnosti, který zabraňuje dvojitým rezervacím a zajišťuje bezproblémovou správu rezervací."
+    },
+    "damage": {
+      "title": "Kontrola poškození",
+      "description": "Digitální systém kontroly poškození s interaktivním 2D schématem automobilu pro efektivní hlášení a dokumentaci poškození."
+    }
+  }
+}
+

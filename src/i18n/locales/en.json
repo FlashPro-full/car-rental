@@ -1,0 +1,32 @@
+{
+  "nav": {
+    "home": "Home",
+    "fleet": "Fleet",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "CAR RENTAL MANAGEMENT SYSTEM",
+    "search": "Search",
+    "pickupLocation": "Pickup Location",
+    "pickupDate": "Pickup Date",
+    "pickupTime": "Pickup Time",
+    "returnDate": "Return Date",
+    "returnTime": "Return Time"
+  },
+  "features": {
+    "fleet": {
+      "title": "Fleet Management",
+      "description": "Comprehensive fleet management with real-time availability tracking and visual grid display of all vehicles with high-quality photos and specifications."
+    },
+    "automation": {
+      "title": "Automated Booking",
+      "description": "Smart booking engine with availability logic that prevents double bookings and ensures seamless reservation management."
+    },
+    "damage": {
+      "title": "Damage Inspection",
+      "description": "Digital damage inspection system with interactive 2D car schematic for efficient damage reporting and documentation."
+    }
+  }
+}
+

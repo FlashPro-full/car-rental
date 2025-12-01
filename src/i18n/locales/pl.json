@@ -1,0 +1,32 @@
+{
+  "nav": {
+    "home": "Strona główna",
+    "fleet": "Flota",
+    "about": "O nas",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "SYSTEM ZARZĄDZANIA WYNAJEM SAMOCHODÓW",
+    "search": "Szukaj",
+    "pickupLocation": "Miejsce odbioru",
+    "pickupDate": "Data odbioru",
+    "pickupTime": "Godzina odbioru",
+    "returnDate": "Data zwrotu",
+    "returnTime": "Godzina zwrotu"
+  },
+  "features": {
+    "fleet": {
+      "title": "Zarządzanie flotą",
+      "description": "Kompleksowe zarządzanie flotą z śledzeniem dostępności w czasie rzeczywistym i wizualnym wyświetlaniem siatki wszystkich pojazdów z wysokiej jakości zdjęciami i specyfikacjami."
+    },
+    "automation": {
+      "title": "Automatyczna rezerwacja",
+      "description": "Inteligentny silnik rezerwacji z logiką dostępności, który zapobiega podwójnym rezerwacjom i zapewnia bezproblemowe zarządzanie rezerwacjami."
+    },
+    "damage": {
+      "title": "Kontrola uszkodzeń",
+      "description": "Cyfrowy system kontroli uszkodzeń z interaktywnym schematem 2D samochodu do efektywnego raportowania i dokumentowania uszkodzeń."
+    }
+  }
+}
+

@@ -1,0 +1,32 @@
+{
+  "nav": {
+    "home": "Home",
+    "fleet": "Vloot",
+    "about": "Over ons",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "AUTOVERHUUR BEHEERSYSTEEM",
+    "search": "Zoeken",
+    "pickupLocation": "Ophaallocatie",
+    "pickupDate": "Ophaaldatum",
+    "pickupTime": "Ophaaltijd",
+    "returnDate": "Retourdatum",
+    "returnTime": "Retourtijd"
+  },
+  "features": {
+    "fleet": {
+      "title": "Vlootbeheer",
+      "description": "Uitgebreid vlootbeheer met real-time beschikbaarheidsvolging en visuele rasterweergave van alle voertuigen met hoogwaardige foto's en specificaties."
+    },
+    "automation": {
+      "title": "Geautomatiseerde boeking",
+      "description": "Slimme boekingsengine met beschikbaarheidslogica die dubbele boekingen voorkomt en naadloos reserveringsbeheer garandeert."
+    },
+    "damage": {
+      "title": "Schade-inspectie",
+      "description": "Digitaal schade-inspectiesysteem met interactief 2D-auto-schema voor efficiënte schaderapportage en documentatie."
+    }
+  }
+}
+
